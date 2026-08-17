@@ -1,0 +1,5 @@
+name: DeathCoords
+version: '${version}'
+main: io.github.blackshadowhrd.deathcoords.paper.DeathCoordsPaperPlugin
+description: Privately reports a player's death coordinates.
+api-version: '26.2'

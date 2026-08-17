@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "deathcoords",
+  "version": "${version}",
+  "name": "DeathCoords",
+  "description": "Privately reports a player's death coordinates.",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "io.github.blackshadowhrd.deathcoords.fabric.DeathCoordsFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

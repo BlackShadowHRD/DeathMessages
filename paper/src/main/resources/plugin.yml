@@ -1,0 +1,6 @@
+name: DeathMessages
+version: '${version}'
+
+main: DocBoti.deathMessages.DeathMessages
+api-version: '26.2'
+load: POSTWORLD

@@ -74,7 +74,7 @@ library.
 
 ## Scope
 
-Only the latest death is retained. DeathCoords stores no names, timestamps, or
+Only the latest death is retained. DeathMessages stores no names, timestamps, or
 history and does not alter normal death messages, drops, XP, respawning, or
 inventory handling. It adds no teleportation, configuration, client code, or
 networking.
